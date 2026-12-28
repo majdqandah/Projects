@@ -2,6 +2,8 @@
 
 Graduation project at Jordan University of Science and Technology (JUST) that scores and optimizes advertisement copy using fine-grained emotion analysis (RoBERTa GoEmotions) and Generative AI (Groq / Llama).
 
+- [GP.pdf](./GP.pdf): Research paper covering the methodology, experiments, and results.
+  
 ## Repository Contents
 - `app.py`: Streamlit user interface for analyzing external ads, batch CSV scoring, and optional LLM rewrites.
 - `ad_quality_pipeline.py`: Core scoring logic, marketing objective rules, hype penalty, and optimization pipeline.
@@ -12,3 +14,5 @@ Graduation project at Jordan University of Science and Technology (JUST) that sc
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+
+
