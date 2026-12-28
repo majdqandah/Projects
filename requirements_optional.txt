@@ -1,0 +1,2 @@
+accelerate>=0.30.0
+sentencepiece>=0.2.0
